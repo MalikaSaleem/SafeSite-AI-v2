@@ -1,0 +1,8 @@
+streamlit
+groq
+reportlab
+ultralytics
+huggingface_hub
+pillow
+
+git+https://github.com/ultralytics/CLIP.git
